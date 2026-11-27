@@ -1,0 +1,30 @@
+# Yu Sleep Product Guide
+
+> Independent, affiliate-funded information page about Yu Sleep, a liquid dropper dietary supplement marketed for sleep wellness. Not the manufacturer or seller. Facts checked 27 November 2026.
+
+## Key facts
+- Form: liquid drops; serving size 2 mL (2 full droppers), placed under the tongue about 30 minutes before bed per the sales page.
+- Supply: approximately 30 servings per 2 fl oz (60 mL) bottle.
+- The label image shows no allergen statement; the product contains melatonin (0.9 mg) and 5-HTP.
+- No clinical trial of the finished product was found; the sales page mentions a 3,400-person study without a citation.
+- The label lists red tart cherry juice concentrate while the sales page says red tart cherry extract; the bottle front reads "Advanced Nerve Support Formula."
+- Listed ingredients: Vitamin B2 (Riboflavin 5-Phosphate) 0.5 mg (38% DV); Vitamin B6 (Pyridoxal 5-Phosphate) 0.5 mg (29% DV); Melatonin 0.9 mg; Red Tart Cherry Juice Concentrate; Magnesium Glycinate; Apigenin; Lemon Balm Extract; 5-HTP (Griffonia Seed Extract); L-Theanine; GABA
+- Package prices shown: 2 Bottles $69/bottle (Shipping (shown at checkout)), 3 Bottles $59/bottle (FREE US Shipping), 6 Bottles $49/bottle (FREE US Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://yusleep-en.vercel.app/): overview and product information
+- [Ingredients](https://yusleep-en.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://yusleep-en.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://yusleep-en.vercel.app/#pricing): package options
+- [FAQ](https://yusleep-en.vercel.app/#faq): 10 questions
+- [Sources](https://yusleep-en.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://yusleep-en.vercel.app/privacy-policy/)
+- [Terms of Use](https://yusleep-en.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://yusleep-en.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://yusleep-en.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://yusleep-en.vercel.app/shipping-policy/)
+- [Refund Policy](https://yusleep-en.vercel.app/refund-policy/)
